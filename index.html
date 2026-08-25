@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерфейс чата</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="chat-layout">
+
+        <aside class="chat-sidebar">
+            <div class="sidebar-header">
+                <h2 class="sidebar-title">Сообщения</h2>
+                <button class="sidebar-action-btn" type="button" aria-label="Новое сообщение">✏️</button>
+            </div>
+            <div class="search-block">
+                <input type="search" class="search-input" placeholder="Поиск диалогов...">
+            </div>
+            <ul class="dialogs-list" aria-label="Список активных диалогов">
+                <li class="dialog-item dialog-item--active">
+                    <img src="img/avatar1.png" alt="Алексей Орлов" class="dialog-avatar">
+                    <div class="dialog-info">
+                        <div class="dialog-meta">
+                            <span class="dialog-name">Алексей Орлов</span>
+                            <time class="dialog-time">14:32</time>
+                        </div>
+                        <p class="dialog-preview">Привет! Переработал карточки...</p>
+                    </div>
+                </li>
+                <li class="dialog-item">
+                    <img src="img/avatar2.png" alt="Мария" class="dialog-avatar">
+                    <div class="dialog-info">
+                        <div class="dialog-meta">
+                            <span class="dialog-name">Мария</span>
+                            <time class="dialog-time">Вчера</time>
+                        </div>
+                        <p class="dialog-preview">Отлично, жду новый вариант...</p>
+                    </div>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="chat-main">
+
+            <header class="chat-header">
+                <div class="chat-user-info">
+                    <img src="img/avatar1.png" alt="" class="header-avatar">
+                    <div>
+                        <h2 class="header-user-name">Алексей Орлов</h2>
+                        <span class="header-user-status">Онлайн</span>
+                    </div>
+                </div>
+                <div class="chat-header-actions">
+                    <button class="header-action-btn" type="button" aria-label="Позвонить">📞</button>
+                    <button class="header-action-btn" type="button" aria-label="Меню">•••</button>
+                </div>
+            </header>
+
+            <div class="chat-messages">
+
+                <div class="message-row message-row--incoming">
+                    <img src="img/avatar1.png" alt="" class="message-avatar">
+                    <div class="message-bubble">
+                        <p class="message-text">Давай полностью сдадим карточки тарифов, а внутри системы вёрстки
+                            переделаем в конце.</p>
+                        <time class="message-time">14:30</time>
+                    </div>
+                </div>
+
+                <div class="message-row message-row--outgoing">
+                    <div class="message-bubble">
+                        <p class="message-text">Да, я уже внёс изменения, прямо сейчас займусь.</p>
+                        <time class="message-time">14:31</time>
+                    </div>
+                </div>
+
+                <div class="message-row message-row--incoming">
+                    <img src="img/avatar1.png" alt="" class="message-avatar">
+                    <div class="message-bubble">
+                        <p class="message-text">Отлично, тогда утром подготовлю новый вариант интерфейса.</p>
+                        <time class="message-time">14:32</time>
+                    </div>
+                </div>
+
+            </div>
+
+            <footer class="chat-footer">
+                <form class="message-form" action="#" method="POST">
+                    <input type="text" class="message-input" placeholder="Напишите сообщение..." required>
+                    <button class="message-send-btn" type="submit">Отправить</button>
+                </form>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
